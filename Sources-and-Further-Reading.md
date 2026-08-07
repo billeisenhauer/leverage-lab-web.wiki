@@ -14,6 +14,9 @@
 | Source | Relevance |
 |---|---|
 | [TameFlow](https://tameflow.com/) | Constraint-focused elevation, throughput, and the interaction of operational, financial, informational, and psychological flow |
+| [TameFlow Campfire Talks #1](https://tameflow.com/blog/2020-05-25/campfire-talks-1/) | Connects Full-Kitting to informational flow, shared understanding, and Touch Time versus Wait Time |
+| [TameFlow Campfire Talks #8](https://tameflow.com/blog/2020-06-03/campfire-talks-8/) | Shows Full-Kitting as a joint business-and-engineering activity that supports economic prioritization |
+| [TameFlow: Pull policies and flow debt](https://tameflow.com/blog/2015-03-18/actionable-agile-metrics-review-part-9/) | How premature or exceptional entry into a flow can make other WIP wait and create system-level debt |
 | [TameFlow: Bottleneck in workflow vs. constraint in process](https://tameflow.com/blog/2014-04-15/bottleneck-in-the-work-flow-vs-constraint-in-the-work-process/) | Why a visible queue or long activity need not govern throughput |
 | [The Kanban Guide, May 2025](https://kanbanguides.org/the-kanban-guide/2025.5/) | Pull-based flow, workflow definition, WIP, throughput, work-item age, and cycle time |
 | [The Scrum Guide, November 2020](https://scrumguides.org/scrum-guide.html) | Transparency, inspection, adaptation, Product Goals, and Sprint-based empirical delivery |
@@ -24,6 +27,7 @@
 ## Books that shaped the model
 
 - Eliyahu M. Goldratt and Jeff Cox, *The Goal*
+- Steve Tendon, *The Book of TameFlow*
 - Steve Tendon and Wolfram Müller, *TameFlow*
 - Daniel S. Vacanti, *Actionable Agile Metrics for Predictability*
 - Matthew Skelton and Manuel Pais, *Team Topologies*

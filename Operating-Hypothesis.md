@@ -85,4 +85,4 @@ The claim should be revised if repeated evidence shows that:
 
 ---
 
-Related: [Constraint Learning Loop](Constraint-Learning-Loop) · [Simulator Model](Simulator-Model)
+Related: [Kitting and Wait States](Kitting-and-Wait-States) · [Constraint Learning Loop](Constraint-Learning-Loop) · [Simulator Model](Simulator-Model)
