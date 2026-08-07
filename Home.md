@@ -1,15 +1,17 @@
 # 🏠 Leverage Lab
 
 > **Owner:** Bill Eisenhauer
-> **Last Updated:** August 6, 2026
+> **Last Updated:** August 7, 2026
 > **Status:** 🚧 Living research
 > **Contributors:** Bill Eisenhauer
 
 ---
 
-> A company-neutral field guide for finding and moving constraints in software delivery systems where humans, agents, platforms, and partners all contribute capacity.
+> A practical guide to finding what slows software delivery when humans, agents, platforms, and partners all do part of the work.
 
-[Leverage Lab](https://billeisenhauer.github.io/leverage-lab-web/) is a small deterministic simulator. This wiki explains the operating hypothesis behind it and offers practices that can be adapted without adopting the simulator's constants.
+[Leverage Lab](https://billeisenhauer.github.io/leverage-lab-web/) is a small, repeatable simulator. This wiki explains the thinking behind it and offers practices that can be used without copying the simulator's numbers.
+
+> **New here?** Start with [Leverage Lab in Plain English](Leverage-Lab-in-Plain-English). It explains the main idea and the important terms in about five minutes.
 
 ## The argument in one picture
 
@@ -25,12 +27,13 @@ flowchart LR
     H --> F
 ```
 
-In prose: adding production capacity only creates leverage when shaping, context, verification, integration, adoption, and ownership can absorb the added output. When they cannot, the useful response is a measured constraint-learning loop rather than another blanket transformation.
+In prose: more building capacity helps only when the rest of the system can keep up. If it cannot, find the part that now sets the pace, improve it, measure the result, and look again.
 
 ## Start here
 
 | If you want to… | Read… |
 |---|---|
+| Get the gist in about five minutes | [Leverage Lab in Plain English](Leverage-Lab-in-Plain-English) |
 | Understand the core claim | [Operating Hypothesis](Operating-Hypothesis) |
 | Understand why work should be ready before commitment | [Kitting and Wait States](Kitting-and-Wait-States) |
 | Design work across people and agents | [Human-Agent Delivery System](Human-Agent-Delivery-System) |
@@ -42,7 +45,7 @@ In prose: adding production capacity only creates leverage when shaping, context
 
 ## What this is—and is not
 
-This is an **operating hypothesis**, not a benchmark, maturity model, branded transformation, or diagnosis of a particular company. It combines established flow and constraint ideas with an emerging question: what changes when implementation becomes more abundant through agents?
+This is a **theory to test**, not a benchmark, maturity score, transformation program, or diagnosis of a particular company. It combines established ideas about flow and constraints with a newer question: what changes when agents make implementation much easier to produce?
 
 The reusable proposition is:
 
@@ -55,4 +58,4 @@ The reusable proposition is:
 
 ---
 
-Next: [Operating Hypothesis](Operating-Hypothesis)
+Next: [Leverage Lab in Plain English](Leverage-Lab-in-Plain-English)
