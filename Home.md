@@ -34,6 +34,7 @@ In prose: adding production capacity only creates leverage when shaping, context
 | Understand the core claim | [Operating Hypothesis](Operating-Hypothesis) |
 | Understand why work should be ready before commitment | [Kitting and Wait States](Kitting-and-Wait-States) |
 | Design work across people and agents | [Human-Agent Delivery System](Human-Agent-Delivery-System) |
+| Make the delivery system visible and choose an intervention | [Flow Discovery and Intervention Rig](Flow-Discovery-and-Intervention-Rig) |
 | Run constraint-focused learning cycles | [Constraint Learning Loop](Constraint-Learning-Loop) |
 | Inspect the simulator's math and limits | [Simulator Model](Simulator-Model) |
 | Use the lab with a team | [Facilitator Guide](Facilitator-Guide) |

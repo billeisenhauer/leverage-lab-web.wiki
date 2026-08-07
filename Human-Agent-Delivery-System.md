@@ -79,4 +79,4 @@ DORA's 2025 research describes AI as an amplifier of an organization's existing 
 
 ---
 
-Related: [Kitting and Wait States](Kitting-and-Wait-States) · [Constraint Learning Loop](Constraint-Learning-Loop) · [Sources and Further Reading](Sources-and-Further-Reading)
+Related: [Kitting and Wait States](Kitting-and-Wait-States) · [Flow Discovery and Intervention Rig](Flow-Discovery-and-Intervention-Rig) · [Constraint Learning Loop](Constraint-Learning-Loop) · [Sources and Further Reading](Sources-and-Further-Reading)

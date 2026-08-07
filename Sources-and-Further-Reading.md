@@ -28,7 +28,9 @@
 
 - Eliyahu M. Goldratt and Jeff Cox, *The Goal*
 - Steve Tendon, *The Book of TameFlow*
+- Steve Tendon, *Standing on Bits: Agile Software Engineering Management at Scale with the Theory of Constraints*
 - Steve Tendon and Wolfram Müller, *TameFlow*
+- Steve Pereira and Andrew Davis, *Flow Engineering: From Value Stream Mapping to Effective Action*
 - Daniel S. Vacanti, *Actionable Agile Metrics for Predictability*
 - Matthew Skelton and Manuel Pais, *Team Topologies*
 - Gene Kim and Steven J. Spear, *Wiring the Winning Organization*

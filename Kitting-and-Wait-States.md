@@ -137,4 +137,4 @@ This page also explains why adding agent or partner capacity can be harmful in t
 
 ---
 
-Related: [Operating Hypothesis](Operating-Hypothesis) · [Human-Agent Delivery System](Human-Agent-Delivery-System) · [Simulator Model](Simulator-Model) · [Sources and Further Reading](Sources-and-Further-Reading)
+Related: [Operating Hypothesis](Operating-Hypothesis) · [Flow Discovery and Intervention Rig](Flow-Discovery-and-Intervention-Rig) · [Human-Agent Delivery System](Human-Agent-Delivery-System) · [Simulator Model](Simulator-Model) · [Sources and Further Reading](Sources-and-Further-Reading)

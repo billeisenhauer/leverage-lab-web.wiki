@@ -89,4 +89,4 @@ In prose: leadership funds a bounded hypothesis, teams execute through their nor
 
 ---
 
-Related: [Operating Hypothesis](Operating-Hypothesis) · [Facilitator Guide](Facilitator-Guide)
+Related: [Operating Hypothesis](Operating-Hypothesis) · [Flow Discovery and Intervention Rig](Flow-Discovery-and-Intervention-Rig) · [Facilitator Guide](Facilitator-Guide)

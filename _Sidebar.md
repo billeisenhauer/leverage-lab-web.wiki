@@ -7,6 +7,7 @@
 - [Operating Hypothesis](Operating-Hypothesis)
 - [Kitting and Wait States](Kitting-and-Wait-States)
 - [Human-Agent Delivery System](Human-Agent-Delivery-System)
+- [Flow Discovery and Intervention Rig](Flow-Discovery-and-Intervention-Rig)
 - [Constraint Learning Loop](Constraint-Learning-Loop)
 
 ## 🔧 Simulator
