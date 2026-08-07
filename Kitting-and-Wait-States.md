@@ -104,6 +104,34 @@ Kitting can materially derisk partner delivery, but it does not derisk the partn
 
 A statement of work is therefore the contractual boundary, not necessarily the operational kit. The usable kit also needs a way into the codebase, a continuous route to internal review, and an owner who can accept and maintain the result. If those conditions are absent, partner output can consume more scarce internal capacity than it adds.
 
+## Kit the relationship, not only the work
+
+An organization can define the conditions under which outside work enters its product and becomes acceptable, releasable, and owned. It should not ordinarily need to dictate every aspect of how the partner manages its own people or internal operation. The durable target is the **interface between organizations**.
+
+Those expectations are negotiated rather than imposed after work begins. They should influence partner selection, be tested through a small evidence-producing engagement, and appear in the statement of work and acceptance model where appropriate.
+
+Partner delivery therefore needs two nested kits:
+
+| Layer | Reuse | What it establishes |
+|---|---|---|
+| Relationship kit | Reused across engagements | Contribution interface, access and security, engineering standards, paved road, decision rights, review capacity, escalation, ownership, and handoff protocol |
+| Work-item kit | Specific to an outcome | Commercial intent, scope and non-goals, dependencies, acceptance evidence, risk, release expectations, and named owner |
+
+The relationship kit creates a stable operating environment within which individual work can be prepared. A useful **Partner Delivery Kit** might include:
+
+- a concise operating charter with responsibilities and decision rights;
+- an executable development environment, repository path, CI checks, and representative examples;
+- relevant architecture maps, standards, and known integration hazards;
+- a Full-Kit and statement-of-work template;
+- an in-flight review and escalation protocol; and
+- a handoff protocol that defines operational readiness and declining partner dependency.
+
+The strongest onboarding artifact is not a large handbook. It is an executable paved road that lets a partner produce a small, acceptable change quickly. Its health can be observed through time to first accepted change, first-pass acceptance, clarification and internal-review demand, kit-related blockers, and partner dependency after handoff.
+
+Too little structure creates review, integration, and ownership debt. Too much imposed process creates expense and compliance theater. The aim is the minimum set of shared constraints needed to protect quality, security, flow, and durable ownership while preserving the partner's useful autonomy.
+
+> That is kitting applied not just to a work item, but to the relationship itself.
+
 ## Observe kit health, not checklist compliance
 
 Useful signals include:
