@@ -1,7 +1,7 @@
 # Operating Hypothesis
 
 > **Owner:** Bill Eisenhauer
-> **Last Updated:** August 6, 2026
+> **Last Updated:** August 7, 2026
 > **Status:** 🚧 Hypothesis under test
 > **Contributors:** Bill Eisenhauer
 
@@ -33,6 +33,8 @@ flowchart LR
 
 In prose: every intermediate output must cross acceptance, integration, use, and ownership boundaries before the model calls it realized value.
 
+> **Intake rule:** Work enters committed flow only when it has a named owner, clear acceptance conditions, a plan for producing evidence, and a reason it belongs in this system. Otherwise, it stays upstream for shaping or bounded discovery instead of becoming an unowned delivery problem.
+
 ## Constraint, bottleneck, and loud queue
 
 A large queue is evidence of pressure, but it does not by itself prove which stage governs whole-system throughput. TameFlow explicitly distinguishes a bottleneck visible in workflow from the system constraint that controls throughput. A slow-looking activity may add elapsed time without setting the rate at which work exits the system.
@@ -60,6 +62,18 @@ flowchart TD
 ```
 
 In prose: added build capacity raises output and also creates downstream demand. Context quality and human judgment influence whether that output survives verification, integration, and adoption. Accepted outcomes produce evidence for the next constraint decision.
+
+## Three places to create leverage
+
+Most software organizations can intervene in three broad ways. Each works on a different part of the [same delivery system](Human-Agent-Delivery-System#a-reference-pipeline).
+
+| Intervention | What it changes | When it becomes leverage | Common failure |
+|---|---|---|---|
+| Shared foundations | Reusable frameworks and services remove repeated work | Teams adopt them and repeated effort falls | Unused capability becomes inventory or creates migration work |
+| Builder experience | The path from intent to validated software, including how humans and agents divide judgment, execution, and verification | Accepted outcomes become faster, safer, or easier to produce | More implementation output overwhelms context, review, or integration |
+| Elastic partner capacity | Outside teams add temporary production capacity | [Relationship and work-item kitting](Kitting-and-Wait-States#kit-the-relationship-not-only-the-work) makes the result reviewable, integrable, and transferable to a long-term owner | Scoping, review, integration, and handoff consume more capacity than the partner adds |
+
+These are not separate systems. Shared foundations can improve the builder path; partners must work through that path; and all three consume scarce attention. Any of them can create negative net leverage when it increases output without increasing accepted and owned outcomes.
 
 ## Relationship to Scrum and Kanban
 
