@@ -1,0 +1,58 @@
+# Sources and Further Reading
+
+> **Owner:** Bill Eisenhauer
+> **Last Updated:** August 6, 2026
+> **Status:** 🚧 Curated public references
+> **Contributors:** Bill Eisenhauer
+
+---
+
+> These references inform the operating hypothesis; they do not validate the simulator's constants or prove its causal relationships.
+
+## Current public guides and research
+
+| Source | Relevance |
+|---|---|
+| [TameFlow](https://tameflow.com/) | Constraint-focused elevation, throughput, and the interaction of operational, financial, informational, and psychological flow |
+| [TameFlow: Bottleneck in workflow vs. constraint in process](https://tameflow.com/blog/2014-04-15/bottleneck-in-the-work-flow-vs-constraint-in-the-work-process/) | Why a visible queue or long activity need not govern throughput |
+| [The Kanban Guide, May 2025](https://kanbanguides.org/the-kanban-guide/2025.5/) | Pull-based flow, workflow definition, WIP, throughput, work-item age, and cycle time |
+| [The Scrum Guide, November 2020](https://scrumguides.org/scrum-guide.html) | Transparency, inspection, adaptation, Product Goals, and Sprint-based empirical delivery |
+| [DORA: State of AI-assisted Software Development 2025](https://dora.dev/research/2025/dora-report/) | Evidence that AI amplifies the strengths and weaknesses of the underlying organizational system |
+| [Anthropic: Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) | Distinguishes workflows from agents and recommends matching complexity to the task |
+| [GitHub: Creating diagrams](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams) | Mermaid support in GitHub wikis and Markdown |
+
+## Books that shaped the model
+
+- Eliyahu M. Goldratt and Jeff Cox, *The Goal*
+- Steve Tendon and Wolfram Müller, *TameFlow*
+- Daniel S. Vacanti, *Actionable Agile Metrics for Predictability*
+- Matthew Skelton and Manuel Pais, *Team Topologies*
+- Gene Kim and Steven J. Spear, *Wiring the Winning Organization*
+- Mik Kersten, *Project to Product*
+
+## Interpretive stance
+
+```mermaid
+flowchart LR
+    A["Established methods"] --> C["Leverage Lab synthesis"]
+    B["Emerging agent research"] --> C
+    C --> D["Executable teaching model"]
+    D --> E["Questions and field experiments"]
+    E -. not proof .-> C
+```
+
+In prose: the lab synthesizes established methods and emerging agent research into a teaching model. Playing it should create questions and field experiments, not be treated as proof of the synthesis.
+
+## Contribution questions
+
+Useful additions to this wiki would answer one of these questions:
+
+- What evidence best distinguishes a visible bottleneck from the governing constraint?
+- How should human-attention capacity be measured without turning judgment into utilization theater?
+- Which adoption and ownership signals are both inexpensive and defensible?
+- How do constraint dynamics differ between product, platform, and partner-delivery work?
+- Which agent tasks reliably increase accepted outcomes rather than intermediate output?
+
+---
+
+Back to [Home](Home)

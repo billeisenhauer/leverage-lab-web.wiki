@@ -1,0 +1,25 @@
+## 🏠 [Home](Home)
+
+---
+
+## 📋 Core hypothesis
+
+- [Operating Hypothesis](Operating-Hypothesis)
+- [Human-Agent Delivery System](Human-Agent-Delivery-System)
+- [Constraint Learning Loop](Constraint-Learning-Loop)
+
+## 🔧 Simulator
+
+- [Simulator Model](Simulator-Model)
+- [Facilitator Guide](Facilitator-Guide)
+
+## 📊 Research
+
+- [Sources and Further Reading](Sources-and-Further-Reading)
+
+---
+
+## 🔗 Project
+
+- [Run Leverage Lab](https://billeisenhauer.github.io/leverage-lab-web/)
+- [Source repository](https://github.com/billeisenhauer/leverage-lab-web)
