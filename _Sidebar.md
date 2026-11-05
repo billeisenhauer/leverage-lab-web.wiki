@@ -14,6 +14,7 @@
 ## 🔧 Simulator
 
 - [Simulator Model](Simulator-Model)
+- [Factory Lab Model](Factory-Lab-Model)
 - [Facilitator Guide](Facilitator-Guide)
 
 ## 📊 Research
@@ -25,4 +26,5 @@
 ## 🔗 Project
 
 - [Run Leverage Lab](https://billeisenhauer.github.io/leverage-lab-web/)
+- [Run Factory Lab](https://billeisenhauer.github.io/leverage-lab-web/factory/)
 - [Source repository](https://github.com/billeisenhauer/leverage-lab-web)
