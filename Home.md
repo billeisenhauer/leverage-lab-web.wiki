@@ -12,6 +12,8 @@
 [Leverage Lab](https://billeisenhauer.github.io/leverage-lab-web/) is a small, repeatable simulator. This wiki explains the thinking behind it and offers practices that can be used without copying the simulator's numbers.
 
 > **New here?** Start with [Leverage Lab in Plain English](Leverage-Lab-in-Plain-English). It explains the main idea and the important terms in about five minutes.
+>
+> **Building with agents?** [Factory Lab](https://billeisenhauer.github.io/leverage-lab-web/factory/) is the companion simulator. It asks which kinds of change can ship without a person reading them. Start with [Factory Lab in Plain English](Factory-Lab-in-Plain-English).
 
 ## The argument in one picture
 
@@ -40,6 +42,8 @@ In prose: more building capacity helps only when the rest of the system can keep
 | Make the delivery system visible and choose an intervention | [Flow Discovery and Intervention Rig](Flow-Discovery-and-Intervention-Rig) |
 | Run constraint-focused learning cycles | [Constraint Learning Loop](Constraint-Learning-Loop) |
 | Inspect the simulator's math and limits | [Simulator Model](Simulator-Model) |
+| Understand Factory Lab in about five minutes | [Factory Lab in Plain English](Factory-Lab-in-Plain-English) |
+| Inspect Factory Lab's model and scenarios | [Factory Lab Model](Factory-Lab-Model) |
 | Use the lab with a team | [Facilitator Guide](Facilitator-Guide) |
 | Trace the ideas to public material | [Sources and Further Reading](Sources-and-Further-Reading) |
 
@@ -55,6 +59,7 @@ The reusable proposition is:
 
 - [Simulator source](https://github.com/billeisenhauer/leverage-lab-web)
 - [Interactive site](https://billeisenhauer.github.io/leverage-lab-web/)
+- [Factory Lab](https://billeisenhauer.github.io/leverage-lab-web/factory/)
 
 ---
 

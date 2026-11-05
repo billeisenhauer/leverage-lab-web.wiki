@@ -24,6 +24,16 @@
 | [Anthropic: Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) | Distinguishes workflows from agents and recommends matching complexity to the task |
 | [GitHub: Creating diagrams](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams) | Mermaid support in GitHub wikis and Markdown |
 
+## Software factories (Factory Lab)
+
+| Source | Relevance |
+|---|---|
+| [Addy Osmani: Software Factories, Light and Dark](https://addyosmani.com/blog/software-factories/) | The lit and dark distinction, and the comprehension debt that unread code creates |
+| [Simon Willison on StrongDM's software factory](https://simonwillison.net/2026/feb/7/software-factory/) | Holdout scenarios the building agent can't see |
+| [Gumloop: Software Factory](https://www.gumloop.com/engineering/software-factory) | Proving a test fails before the fix and passes after; merge outcomes as the factory's scorecard |
+| [Paul Dix: The Software Factory and the Inevitability of RSI Software](https://pauldix.com/the-software-factory-and-the-inevitability-of-rsi-software) | Using the cheapest check that gives real evidence |
+| [Itamar Friedman: Software Factory Engineer](https://x.com/itamar_mar/status/2118356299612033305) | Separating consequence from the size of a change; measuring the verifier itself |
+
 ## Books that shaped the model
 
 - Eliyahu M. Goldratt and Jeff Cox, *The Goal*

@@ -9,6 +9,8 @@
 
 > Leverage Lab asks where the constraint is. Factory Lab zooms into its Build and Verify stages and asks which work can merge without a person reading it, and when you would find out you were wrong.
 
+> **New here?** Read [Factory Lab in Plain English](Factory-Lab-in-Plain-English) first.
+
 ## The proposition
 
 Escaped defects surface weeks after they merge. A factory judged on what it can see is judged before the evidence exists. The lab makes that delay visible: in its *Lights out* scenario, the first six weeks surface 15 harm and merge 75.
@@ -56,10 +58,7 @@ Easy mode runs each choice through 24 futures of the rest of the run and labels 
 
 ## Using it with a team
 
-- Play *Lockdown* first. Most teams recognize it.
-- Before each cycle, ask the group which room will produce the next incident, and why.
-- After the debrief, ask which of the factory's reported numbers you would have trusted in week 6.
-- Map the six rooms to your own system. The useful argument is about which of your rooms belong in which consequence band.
+See the [Factory Lab section of the Facilitator Guide](Facilitator-Guide#factory-lab) for a suggested order, questions for each step, and a template for turning a session into one real standing grant.
 
 ## Model limits
 

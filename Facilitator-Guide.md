@@ -95,6 +95,64 @@ End with one small receipt template:
 
 The desired result is not agreement about the simulator. It is a safer, faster way to test a real operating assumption.
 
+## Factory Lab
+
+[Factory Lab](https://billeisenhauer.github.io/leverage-lab-web/factory/) runs the same way, with a different question: which kinds of change can ship without a person reading them? It works best after one Leverage Lab scenario, once the group agrees that human attention is capacity. New participants can read [Factory Lab in Plain English](Factory-Lab-in-Plain-English) first.
+
+### Suggested order
+
+| Scenario | Why play it | Mode |
+|---|---|---|
+| Lockdown | Most teams recognize it. It shows the cost of reading everything | Hard |
+| Lights out | Shows how good the first cycle looks, and what was hidden | Hard, then replay in Easy |
+| The silent charge or The quiet bump | Shows that some mistakes only one kind of check can see | Hard |
+
+### Before each cycle
+
+Require a sentence in this form:
+
+> We will run **[room]** dark because the checks catch **[kind of mistake]** there and a mistake costs **[low / moderate / severe]**; we expect the next incident to come from **[room]**.
+
+### After each receipt
+
+Ask:
+
+- Which number on the screen would you have trusted in week 6? Which would have misled you?
+- Did an incident tell you something about the room, or about the checks?
+- Where did your review time go: reading, or cleaning up incidents?
+- Which room would you take back first, and what evidence would make you darken it again?
+
+### After the debrief
+
+Ask:
+
+- Where did the 200 futures disagree with your single run?
+- Which of your rooms map to the lab's severe rooms?
+- What would you have to measure to know your real checks' catch rate?
+
+### Traps specific to Factory Lab
+
+- Do not judge a dark room by one quiet cycle. Most escapes take weeks.
+- Do not treat the reported catch rate as the real one.
+- Do not equate a small change with a safe change.
+- Do not read "Looks good now, costs later" as "bad". It means the evidence isn't in yet.
+- Do not treat reading everything as the safe answer. It moves the constraint to the reader.
+
+### Convert play into a field experiment
+
+End with one standing grant for a single kind of work:
+
+| Field | Team entry |
+|---|---|
+| Kind of change | |
+| Why the checks can judge it | |
+| What it may not touch | |
+| Evidence required before merge | |
+| Who grants it | |
+| Expiry date | |
+| What revokes it (for example, the first escaped defect) | |
+| How you'll measure the checks first | |
+
 ---
 
 Related: [Constraint Learning Loop](Constraint-Learning-Loop) · [Simulator Model](Simulator-Model)

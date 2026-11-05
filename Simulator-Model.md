@@ -99,4 +99,4 @@ The most important caveat is simple: **Easy mode reveals this model's answer, no
 
 ---
 
-Related: [Kitting and Wait States](Kitting-and-Wait-States) · [Facilitator Guide](Facilitator-Guide) · [Simulator source](https://github.com/billeisenhauer/leverage-lab-web)
+Related: [Factory Lab Model](Factory-Lab-Model), which zooms into Build and Verify · [Kitting and Wait States](Kitting-and-Wait-States) · [Facilitator Guide](Facilitator-Guide) · [Simulator source](https://github.com/billeisenhauer/leverage-lab-web)

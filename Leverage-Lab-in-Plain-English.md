@@ -106,6 +106,10 @@ Agents are a good fit when the goal and checks are clear and mistakes are easy t
 
 As agent output grows, human attention may become the constraint. Product decisions, risk review, security, integration, and ownership do not become free just because implementation is faster.
 
+## Which agent work can ship unread?
+
+Once agents build, someone still has to decide which of their changes a person reads before they ship. Reading everything makes that person the constraint. Reading nothing lets mistakes through, and most of them surface weeks later. The companion simulator, [Factory Lab](Factory-Lab-in-Plain-English), is about that decision.
+
 ## Outside partners
 
 An outside partner adds useful capacity only when the organization can absorb and own the result.

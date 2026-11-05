@@ -5,6 +5,7 @@
 ## 📋 Core hypothesis
 
 - [Leverage Lab in Plain English](Leverage-Lab-in-Plain-English)
+- [Factory Lab in Plain English](Factory-Lab-in-Plain-English)
 - [Operating Hypothesis](Operating-Hypothesis)
 - [Kitting and Wait States](Kitting-and-Wait-States)
 - [Human-Agent Delivery System](Human-Agent-Delivery-System)
